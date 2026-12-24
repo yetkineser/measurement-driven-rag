@@ -1,0 +1,820 @@
+{
+  "description": "De-identified development-set top-1 retrieval scores for Part 1 out-of-scope AUROC reproduction (51 answerable across 38 anonymous concept clusters + 30 out-of-scope, 29 LLM-adjudicated strict out-of-scope). Query texts, document IDs, internal identifiers, and concept names are stripped; rows and cluster labels are randomly shuffled; raw top-1 scores are preserved unchanged for exact AUROC and concept-clustered bootstrap reproduction.",
+  "n_queries": 81,
+  "n_answerable": 51,
+  "n_answerable_concepts": 38,
+  "n_out_of_scope": 30,
+  "n_strict_ood": 29,
+  "queries": [
+    {
+      "query_id": "q001",
+      "concept_group": "c10",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 8.57521,
+      "dense_top1": 0.7133,
+      "rrf_top1": 0.02872
+    },
+    {
+      "query_id": "q002",
+      "concept_group": "c34",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 12.02448,
+      "dense_top1": 0.70868,
+      "rrf_top1": 0.02944
+    },
+    {
+      "query_id": "q003",
+      "concept_group": "o28",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 14.21495,
+      "dense_top1": 0.54905,
+      "rrf_top1": 0.02295
+    },
+    {
+      "query_id": "q004",
+      "concept_group": "o12",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 13.63755,
+      "dense_top1": 0.48833,
+      "rrf_top1": 0.01639
+    },
+    {
+      "query_id": "q005",
+      "concept_group": "c03",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 17.33836,
+      "dense_top1": 0.60279,
+      "rrf_top1": 0.03009
+    },
+    {
+      "query_id": "q006",
+      "concept_group": "c05",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 19.56914,
+      "dense_top1": 0.58124,
+      "rrf_top1": 0.02862
+    },
+    {
+      "query_id": "q007",
+      "concept_group": "c30",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 14.23611,
+      "dense_top1": 0.68121,
+      "rrf_top1": 0.03279
+    },
+    {
+      "query_id": "q008",
+      "concept_group": "c33",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 19.9905,
+      "dense_top1": 0.62417,
+      "rrf_top1": 0.03202
+    },
+    {
+      "query_id": "q009",
+      "concept_group": "o03",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 0.0,
+      "dense_top1": 0.4879,
+      "rrf_top1": 0.01639
+    },
+    {
+      "query_id": "q010",
+      "concept_group": "c08",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 38.58994,
+      "dense_top1": 0.61743,
+      "rrf_top1": 0.03252
+    },
+    {
+      "query_id": "q011",
+      "concept_group": "c26",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 30.68763,
+      "dense_top1": 0.64309,
+      "rrf_top1": 0.0242
+    },
+    {
+      "query_id": "q012",
+      "concept_group": "o04",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 19.54617,
+      "dense_top1": 0.55653,
+      "rrf_top1": 0.02848
+    },
+    {
+      "query_id": "q013",
+      "concept_group": "o26",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 26.48602,
+      "dense_top1": 0.4609,
+      "rrf_top1": 0.03175
+    },
+    {
+      "query_id": "q014",
+      "concept_group": "o27",
+      "label": "out_of_scope",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 16.91541,
+      "dense_top1": 0.59179,
+      "rrf_top1": 0.02055
+    },
+    {
+      "query_id": "q015",
+      "concept_group": "o19",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 9.33794,
+      "dense_top1": 0.47273,
+      "rrf_top1": 0.02546
+    },
+    {
+      "query_id": "q016",
+      "concept_group": "c14",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 40.29127,
+      "dense_top1": 0.66876,
+      "rrf_top1": 0.03227
+    },
+    {
+      "query_id": "q017",
+      "concept_group": "o23",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 11.96156,
+      "dense_top1": 0.53776,
+      "rrf_top1": 0.01639
+    },
+    {
+      "query_id": "q018",
+      "concept_group": "c07",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 26.84318,
+      "dense_top1": 0.63592,
+      "rrf_top1": 0.03279
+    },
+    {
+      "query_id": "q019",
+      "concept_group": "c05",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 12.59579,
+      "dense_top1": 0.6014,
+      "rrf_top1": 0.02789
+    },
+    {
+      "query_id": "q020",
+      "concept_group": "c11",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 38.08929,
+      "dense_top1": 0.6626,
+      "rrf_top1": 0.03226
+    },
+    {
+      "query_id": "q021",
+      "concept_group": "o06",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 23.62381,
+      "dense_top1": 0.51768,
+      "rrf_top1": 0.02957
+    },
+    {
+      "query_id": "q022",
+      "concept_group": "c22",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 38.25874,
+      "dense_top1": 0.66316,
+      "rrf_top1": 0.03054
+    },
+    {
+      "query_id": "q023",
+      "concept_group": "c18",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 10.72436,
+      "dense_top1": 0.61839,
+      "rrf_top1": 0.02484
+    },
+    {
+      "query_id": "q024",
+      "concept_group": "c13",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 26.4814,
+      "dense_top1": 0.68135,
+      "rrf_top1": 0.03037
+    },
+    {
+      "query_id": "q025",
+      "concept_group": "c05",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 28.41639,
+      "dense_top1": 0.59833,
+      "rrf_top1": 0.02996
+    },
+    {
+      "query_id": "q026",
+      "concept_group": "c32",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 14.76005,
+      "dense_top1": 0.63153,
+      "rrf_top1": 0.02764
+    },
+    {
+      "query_id": "q027",
+      "concept_group": "o07",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 18.83985,
+      "dense_top1": 0.46369,
+      "rrf_top1": 0.02753
+    },
+    {
+      "query_id": "q028",
+      "concept_group": "c34",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 31.25882,
+      "dense_top1": 0.69893,
+      "rrf_top1": 0.03279
+    },
+    {
+      "query_id": "q029",
+      "concept_group": "c25",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 32.75649,
+      "dense_top1": 0.63863,
+      "rrf_top1": 0.03252
+    },
+    {
+      "query_id": "q030",
+      "concept_group": "o17",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 14.36316,
+      "dense_top1": 0.47795,
+      "rrf_top1": 0.02556
+    },
+    {
+      "query_id": "q031",
+      "concept_group": "o02",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 14.77592,
+      "dense_top1": 0.54464,
+      "rrf_top1": 0.02991
+    },
+    {
+      "query_id": "q032",
+      "concept_group": "o09",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 14.33786,
+      "dense_top1": 0.49609,
+      "rrf_top1": 0.01639
+    },
+    {
+      "query_id": "q033",
+      "concept_group": "c24",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 13.07465,
+      "dense_top1": 0.63802,
+      "rrf_top1": 0.03154
+    },
+    {
+      "query_id": "q034",
+      "concept_group": "o15",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 25.16736,
+      "dense_top1": 0.54501,
+      "rrf_top1": 0.03279
+    },
+    {
+      "query_id": "q035",
+      "concept_group": "c28",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 37.79029,
+      "dense_top1": 0.6288,
+      "rrf_top1": 0.03279
+    },
+    {
+      "query_id": "q036",
+      "concept_group": "o14",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 16.92873,
+      "dense_top1": 0.56329,
+      "rrf_top1": 0.02736
+    },
+    {
+      "query_id": "q037",
+      "concept_group": "o18",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 24.97716,
+      "dense_top1": 0.54292,
+      "rrf_top1": 0.02967
+    },
+    {
+      "query_id": "q038",
+      "concept_group": "c16",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 18.68428,
+      "dense_top1": 0.60098,
+      "rrf_top1": 0.03178
+    },
+    {
+      "query_id": "q039",
+      "concept_group": "o30",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 16.34259,
+      "dense_top1": 0.54237,
+      "rrf_top1": 0.02546
+    },
+    {
+      "query_id": "q040",
+      "concept_group": "c31",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 21.72157,
+      "dense_top1": 0.58992,
+      "rrf_top1": 0.02991
+    },
+    {
+      "query_id": "q041",
+      "concept_group": "o29",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 15.99484,
+      "dense_top1": 0.51091,
+      "rrf_top1": 0.02867
+    },
+    {
+      "query_id": "q042",
+      "concept_group": "c19",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 36.40614,
+      "dense_top1": 0.6613,
+      "rrf_top1": 0.03227
+    },
+    {
+      "query_id": "q043",
+      "concept_group": "c02",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 43.17727,
+      "dense_top1": 0.76448,
+      "rrf_top1": 0.03279
+    },
+    {
+      "query_id": "q044",
+      "concept_group": "c06",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 13.39149,
+      "dense_top1": 0.64821,
+      "rrf_top1": 0.03279
+    },
+    {
+      "query_id": "q045",
+      "concept_group": "c01",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 12.27567,
+      "dense_top1": 0.57323,
+      "rrf_top1": 0.02724
+    },
+    {
+      "query_id": "q046",
+      "concept_group": "c27",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 30.11024,
+      "dense_top1": 0.70553,
+      "rrf_top1": 0.03175
+    },
+    {
+      "query_id": "q047",
+      "concept_group": "o10",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 17.31683,
+      "dense_top1": 0.44632,
+      "rrf_top1": 0.03041
+    },
+    {
+      "query_id": "q048",
+      "concept_group": "o20",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 12.04446,
+      "dense_top1": 0.45363,
+      "rrf_top1": 0.02938
+    },
+    {
+      "query_id": "q049",
+      "concept_group": "c26",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 25.96574,
+      "dense_top1": 0.60539,
+      "rrf_top1": 0.02699
+    },
+    {
+      "query_id": "q050",
+      "concept_group": "o22",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 26.42287,
+      "dense_top1": 0.59273,
+      "rrf_top1": 0.02904
+    },
+    {
+      "query_id": "q051",
+      "concept_group": "c35",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 35.16978,
+      "dense_top1": 0.74684,
+      "rrf_top1": 0.03175
+    },
+    {
+      "query_id": "q052",
+      "concept_group": "o05",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 12.40735,
+      "dense_top1": 0.55142,
+      "rrf_top1": 0.02035
+    },
+    {
+      "query_id": "q053",
+      "concept_group": "c12",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 10.72436,
+      "dense_top1": 0.6434,
+      "rrf_top1": 0.02862
+    },
+    {
+      "query_id": "q054",
+      "concept_group": "c01",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 14.09199,
+      "dense_top1": 0.43323,
+      "rrf_top1": 0.02976
+    },
+    {
+      "query_id": "q055",
+      "concept_group": "c09",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 38.08236,
+      "dense_top1": 0.66844,
+      "rrf_top1": 0.03175
+    },
+    {
+      "query_id": "q056",
+      "concept_group": "o11",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 20.04713,
+      "dense_top1": 0.45763,
+      "rrf_top1": 0.03252
+    },
+    {
+      "query_id": "q057",
+      "concept_group": "c20",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 24.02027,
+      "dense_top1": 0.65534,
+      "rrf_top1": 0.03202
+    },
+    {
+      "query_id": "q058",
+      "concept_group": "c29",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 29.03517,
+      "dense_top1": 0.68135,
+      "rrf_top1": 0.02021
+    },
+    {
+      "query_id": "q059",
+      "concept_group": "c04",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 35.53924,
+      "dense_top1": 0.66384,
+      "rrf_top1": 0.03105
+    },
+    {
+      "query_id": "q060",
+      "concept_group": "c23",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 19.61617,
+      "dense_top1": 0.67706,
+      "rrf_top1": 0.03041
+    },
+    {
+      "query_id": "q061",
+      "concept_group": "c21",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 46.4261,
+      "dense_top1": 0.66484,
+      "rrf_top1": 0.03252
+    },
+    {
+      "query_id": "q062",
+      "concept_group": "o24",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 15.05201,
+      "dense_top1": 0.51202,
+      "rrf_top1": 0.03227
+    },
+    {
+      "query_id": "q063",
+      "concept_group": "c15",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 27.35505,
+      "dense_top1": 0.64432,
+      "rrf_top1": 0.02881
+    },
+    {
+      "query_id": "q064",
+      "concept_group": "c04",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 29.84888,
+      "dense_top1": 0.63111,
+      "rrf_top1": 0.03252
+    },
+    {
+      "query_id": "q065",
+      "concept_group": "c17",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 43.24716,
+      "dense_top1": 0.73264,
+      "rrf_top1": 0.03227
+    },
+    {
+      "query_id": "q066",
+      "concept_group": "c06",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 10.82767,
+      "dense_top1": 0.63205,
+      "rrf_top1": 0.03132
+    },
+    {
+      "query_id": "q067",
+      "concept_group": "c13",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 34.44067,
+      "dense_top1": 0.67036,
+      "rrf_top1": 0.03175
+    },
+    {
+      "query_id": "q068",
+      "concept_group": "c21",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 42.76611,
+      "dense_top1": 0.71852,
+      "rrf_top1": 0.03226
+    },
+    {
+      "query_id": "q069",
+      "concept_group": "o16",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 10.36644,
+      "dense_top1": 0.53312,
+      "rrf_top1": 0.01639
+    },
+    {
+      "query_id": "q070",
+      "concept_group": "c06",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 10.82767,
+      "dense_top1": 0.64214,
+      "rrf_top1": 0.02844
+    },
+    {
+      "query_id": "q071",
+      "concept_group": "o13",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 7.80556,
+      "dense_top1": 0.55528,
+      "rrf_top1": 0.02686
+    },
+    {
+      "query_id": "q072",
+      "concept_group": "c36",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 34.10062,
+      "dense_top1": 0.72719,
+      "rrf_top1": 0.03279
+    },
+    {
+      "query_id": "q073",
+      "concept_group": "c37",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 18.98666,
+      "dense_top1": 0.59801,
+      "rrf_top1": 0.03279
+    },
+    {
+      "query_id": "q074",
+      "concept_group": "o21",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "en",
+      "bm25_top1": 19.63608,
+      "dense_top1": 0.53031,
+      "rrf_top1": 0.02485
+    },
+    {
+      "query_id": "q075",
+      "concept_group": "o25",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 10.96351,
+      "dense_top1": 0.46785,
+      "rrf_top1": 0.01639
+    },
+    {
+      "query_id": "q076",
+      "concept_group": "c17",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 24.43893,
+      "dense_top1": 0.70505,
+      "rrf_top1": 0.03226
+    },
+    {
+      "query_id": "q077",
+      "concept_group": "c04",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 37.50583,
+      "dense_top1": 0.68753,
+      "rrf_top1": 0.03252
+    },
+    {
+      "query_id": "q078",
+      "concept_group": "c04",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "tr",
+      "bm25_top1": 13.16681,
+      "dense_top1": 0.62782,
+      "rrf_top1": 0.03089
+    },
+    {
+      "query_id": "q079",
+      "concept_group": "o08",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 23.40016,
+      "dense_top1": 0.51535,
+      "rrf_top1": 0.02955
+    },
+    {
+      "query_id": "q080",
+      "concept_group": "o01",
+      "label": "out_of_scope",
+      "strict_ood": true,
+      "lang": "tr",
+      "bm25_top1": 12.08309,
+      "dense_top1": 0.57209,
+      "rrf_top1": 0.03089
+    },
+    {
+      "query_id": "q081",
+      "concept_group": "c38",
+      "label": "answerable",
+      "strict_ood": false,
+      "lang": "en",
+      "bm25_top1": 42.89866,
+      "dense_top1": 0.75245,
+      "rrf_top1": 0.03279
+    }
+  ]
+}

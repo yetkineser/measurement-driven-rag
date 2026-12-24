@@ -1,0 +1,44 @@
+{
+  "cpu_model": "AMD EPYC-Rome Processor",
+  "vcpus": 4,
+  "ram_gb": 7.56,
+  "has_avx512_vnni": false,
+  "has_avx2": true,
+  "isa_target": "avx2",
+  "ort_version": "1.32.0",
+  "workload": {
+    "candidates_per_query": 20,
+    "max_tokens": 256,
+    "quantization": "int8",
+    "unit_note": "onnx_mb and rss_mb are measured in MiB (bytes / 1024^2); ram_gb in GiB (bytes / 1024^3)"
+  },
+  "models": {
+    "bge_reranker_v2_m3": {
+      "hf_id": "BAAI/bge-reranker-v2-m3",
+      "license": "Apache-2.0",
+      "onnx_mb": 543.3,
+      "p50_ms": 6731.6,
+      "p95_ms": 6895.4,
+      "mean_ms": 6715.0,
+      "rss_mb": 1656.9
+    },
+    "gte_multilingual_reranker_base": {
+      "hf_id": "Alibaba-NLP/gte-multilingual-reranker-base",
+      "license": "Apache-2.0",
+      "onnx_mb": 324.6,
+      "p50_ms": 2878.8,
+      "p95_ms": 2981.7,
+      "mean_ms": 2885.3,
+      "rss_mb": 1408.6
+    },
+    "jina_reranker_v2_base_multilingual": {
+      "hf_id": "jinaai/jina-reranker-v2-base-multilingual",
+      "license": "CC-BY-NC-4.0 (personal/non-commercial)",
+      "onnx_mb": 266.3,
+      "p50_ms": 2365.0,
+      "p95_ms": 2421.1,
+      "mean_ms": 2349.9,
+      "rss_mb": 1075.6
+    }
+  }
+}

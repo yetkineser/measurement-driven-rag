@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "measurement-driven-rag"
+version = "0.1.0"
+description = "Reproducible retrieval, chunking, float16 mmap scanning, and RRF vs. AUROC benchmarks for the Measurement-Driven RAG series."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Yetkin Eser" }]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

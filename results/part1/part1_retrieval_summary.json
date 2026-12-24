@@ -1,0 +1,84 @@
+{
+  "corpus": {
+    "documents": 658,
+    "pdfs": 336,
+    "markdown": 322,
+    "structure_aware_chunks": 32209
+  },
+  "dev_eval": {
+    "answerable": 51,
+    "unique_concepts": 38,
+    "out_of_scope": 30,
+    "strict_adjudicated_ood": 29,
+    "original_concept_clustered_ci95_b10000": {
+      "bge_m3_dense": [0.9283, 1.0],
+      "rrf_bm25_dense": [0.6827, 0.8961]
+    }
+  },
+  "mmap_block_benchmark_logged": {
+    "rows": 32209,
+    "dim": 1024,
+    "dtype": "float16",
+    "block_32768": {
+      "p50_ms": 5.58,
+      "peak_rss_mib": 219.45
+    },
+    "block_4096": {
+      "p50_ms": 3.74,
+      "peak_rss_mib": 109.59
+    },
+    "recall_at_10_vs_float32": 1.0
+  },
+  "query_embed_mps_ms": 16.8,
+  "arms": [
+    {
+      "name": "BM25 (FTS5, heading 3x)",
+      "recall_at_10": 0.688,
+      "raw_ndcg_at_5": 0.621,
+      "auroc": 0.747,
+      "auroc_4dp": 0.7471,
+      "scan_p50_ms": 9.9
+    },
+    {
+      "name": "BM25 (pre-translated EN, excl. translation)",
+      "recall_at_10": 0.691,
+      "raw_ndcg_at_5": 0.635,
+      "auroc": 0.814,
+      "auroc_4dp": 0.8137,
+      "scan_p50_ms": 15.9
+    },
+    {
+      "name": "bge-m3 dense (semantic vectors)",
+      "recall_at_10": 0.741,
+      "raw_ndcg_at_5": 0.68,
+      "auroc": 0.976,
+      "auroc_4dp": 0.9765,
+      "scan_p50_ms": 5.8,
+      "note": "exact AUROC 1494/1530 = 0.97647; pre-block-fix scan 5.8 ms, isolated block=4096 scan 3.74 ms"
+    },
+    {
+      "name": "bge-m3 sparse (alone)",
+      "recall_at_10": 0.578,
+      "raw_ndcg_at_5": 0.598,
+      "auroc": 0.948,
+      "auroc_4dp": 0.9484,
+      "scan_p50_ms": 8.8
+    },
+    {
+      "name": "RRF (BM25 + dense)",
+      "recall_at_10": 0.807,
+      "raw_ndcg_at_5": 0.701,
+      "auroc": 0.797,
+      "auroc_4dp": 0.7974,
+      "scan_p50_ms": 16.2
+    },
+    {
+      "name": "RRF (BM25 + dense + sparse)",
+      "recall_at_10": 0.769,
+      "raw_ndcg_at_5": 0.686,
+      "auroc": 0.843,
+      "auroc_4dp": 0.8431,
+      "scan_p50_ms": 25.4
+    }
+  ]
+}
